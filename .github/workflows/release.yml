@@ -1,9 +1,8 @@
 name: Release
 
 on:
-  push:
-    tags:
-      - 'v*'
+  # Auto-trigger tag dimatikan 2026-12-19: manual via Run workflow.
+  workflow_dispatch:
 
 permissions:
   contents: write
